@@ -1,39 +1,39 @@
-# # day 8
-# # q 1
-# evencount = 0
-# oddcount = 0
-# for i in range(1,11):
-#     num = int(input("enter the number:-"))
-#     if num % 2 == 0:
-#         evencount = evencount + 1
-#     else:
-#         oddcount = oddcount + 1
-# print(evencount)
-# print(oddcount)            
+# day 8
+# q 1
+evencount = 0
+oddcount = 0
+for i in range(1,11):
+    num = int(input("enter the number:-"))
+    if num % 2 == 0:
+        evencount = evencount + 1
+    else:
+        oddcount = oddcount + 1
+print(evencount)
+print(oddcount)            
 
-# # q2
-# sumeven = 0
-# sumodd = 0
-# for i in range(1,6):
-#     num = int(input("enter the number:-"))
-#     if num % 2 == 0:
-#         sumeven = sumeven + num
-#     else:
-#         sumodd = sumodd + num
-# print(sumeven)
-# print(sumodd)   
+# q2
+sumeven = 0
+sumodd = 0
+for i in range(1,6):
+    num = int(input("enter the number:-"))
+    if num % 2 == 0:
+        sumeven = sumeven + num
+    else:
+        sumodd = sumodd + num
+print(sumeven)
+print(sumodd)   
 
-# # q3
-# # find largest number
-# max_even = None
-# for i in range(1,11):
-#     num = int(input("enter the number:-"))
-#     if num % 2 == 0:
-#        if max_even == None:
-#         max_even = num
-#        elif num > max_even:
-#         max_even = num
-# print(max_even)
+# q3
+# find largest number
+max_even = None
+for i in range(1,11):
+    num = int(input("enter the number:-"))
+    if num % 2 == 0:
+       if max_even == None:
+        max_even = num
+       elif num > max_even:
+        max_even = num
+print(max_even)
         
 
 # dsa linked list
