@@ -1,25 +1,25 @@
-numbers = []
-unique_list = []
-for i in range(1,11):
-    num = int(input("enter the number:-"))
-    numbers.append(num)
-    for num in numbers:
-        if num not in unique_list:
-            unique_list.append(num)
-print(numbers)
-print(unique_list)   
+# numbers = []
+# unique_list = []
+# for i in range(1,11):
+#     num = int(input("enter the number:-"))
+#     numbers.append(num)
+#     for num in numbers:
+#         if num not in unique_list:
+#             unique_list.append(num)
+# print(numbers)
+# print(unique_list)   
 
-# # q2
-even_num = []
-odd_num = []
-for i in range(1,6):
-   num = int(input("enter the number:-"))
-   if num % 2 == 0:
-       even_num.append(num)
-   else :
-       odd_num.append(num) 
-print(even_num)
-print(odd_num)         
+# # # q2
+# even_num = []
+# odd_num = []
+# for i in range(1,6):
+#    num = int(input("enter the number:-"))
+#    if num % 2 == 0:
+#        even_num.append(num)
+#    else :
+#        odd_num.append(num) 
+# print(even_num)
+# print(odd_num)         
 
 # # q3
 common_list = []
